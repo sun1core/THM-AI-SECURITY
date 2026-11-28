@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hello Rabin/Rajan bhaii.md",
+                "file": "A.   AI Fundamentals/1. The Building Blocks of AI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rajan bhaii"
+              "title": "1. The Building Blocks of AI"
             }
           }
         ]
@@ -199,6 +199,12 @@
   },
   "active": "83284ea5daae8d59",
   "lastOpenFiles": [
+    "A.   AI Fundamentals/5. AI Forensics.md",
+    "A.   AI Fundamentals/4. Prompt Engineering.md",
+    "A.   AI Fundamentals/3. AI Models & Data.md",
+    "A.   AI Fundamentals/2. AI Security Threats.md",
+    "A.   AI Fundamentals/1. The Building Blocks of AI.md",
+    "A.   AI Fundamentals",
     "Hello Rabin/Rajan bhaii.md",
     "Hello Rabin",
     "Rabin Budhathoki",
